@@ -28,3 +28,18 @@ __5. Правовая «удавка»:__ п.5.13 — доплаты __свер�
 __Технические заметки:__ браузер Firefox для Playwright отсутствовал — установил нужную сборку (`firefox-1586`); обычный сетевой доступ к рунету из окружения закрыт (SSL-блок), поэтому всё делал через Playwright, как вы и указали; PDF извлекал через eval-fetch → base64 → PyMuPDF-рендер.
 
 __Рекомендация по вашей задаче:__ для __приватного OneDev (Java)__ этот тариф формально запрещён — сначала согласуйте OneDev с поддержкой, а бэкапы держите __вне этого хостера__.
+
+## Источники (ссылки для проверки)
+
+Полная таблица «утверждение → источник» — в `evidence\04_sources_and_verification.md`. Дата сбора: 2026-12-16.
+
+- Тарифы/главная: https://cloudcore.ru/
+- Новости (след «RocketCloud», рост цен 24.03.2025): https://cloudcore.ru/news
+- Реквизиты: https://cloudcore.ru/contacts
+- **Договор-оферта:** https://cloudcore.ru/off.pdf · Политика ПДн: https://cloudcore.ru/privacy.pdf
+- Двойник-бренд (то же юрлицо): https://rocketcloud.ru/contacts · https://rocketcloud.ru/news
+- ЕГРЮЛ-карточка (риск, УК, лицензии, арбитраж): https://www.list-org.com/company/6075508
+- WHOIS: https://whois.ru/cloudcore.ru · https://whois.ru/rocketcloud.ru
+- История домена (Wayback): список снимков — https://web.archive.org/cdx/search/cdx?url=cloudcore.ru&fl=timestamp,statuscode&collapse=timestamp:6&limit=50 ; снимки https://web.archive.org/web/20160306004529/http://cloudcore.ru/ и https://web.archive.org/web/20221005115925/http://cloudcore.ru/
+
+Ключевые пункты оферты — на страницах локальных рендеров: п.4.1.14 → `render\page_04.png`; п.5.13/5.14 → `render\page_07.png`; п.7.5 → `render\page_08.png`; п.8.3-8.5 → `render\page_09.png`; лимиты IaaS Lite → `render\page_12.png`; SLA → `render\page_11.png`–`page_13.png`.

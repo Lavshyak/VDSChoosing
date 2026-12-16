@@ -149,6 +149,37 @@
 - `evidence/03_domain_and_brand_history.md` — WHOIS, Wayback, связь с RocketCloud.
 - `evidence/shot_*.png` — скриншоты CloudCore (новости/тарифы/реквизиты) и RocketCloud (реквизиты).
 
-Источники: cloudcore.ru, rocketcloud.ru, web.archive.org, whois.ru, list-org.com, html.duckduckgo.com
-(все — через Playwright, т.к. обычный сетевой доступ к рунету из окружения закрыт).
+## 7. Источники и как проверить (ссылки)
+
+Полная таблица «утверждение → источник → где именно» — в **`evidence/04_sources_and_verification.md`**.
+Дата сбора: **2026-12-16**. Все ссылки открывались через Playwright (обычный доступ к рунету из окружения закрыт).
+
+**Официальный сайт CloudCore**
+- Главная/тарифы: https://cloudcore.ru/
+- Новости (след «RocketCloud», рост цен 24.03.2025): https://cloudcore.ru/news
+- Реквизиты: https://cloudcore.ru/contacts
+- **Договор-оферта:** https://cloudcore.ru/off.pdf · **Политика ПДн:** https://cloudcore.ru/privacy.pdf
+
+**Двойник-бренд RocketCloud (то же юрлицо, сайт-клон)**
+- Реквизиты (те же): https://rocketcloud.ru/contacts
+- Новости (идентичны): https://rocketcloud.ru/news
+
+**Юрлицо / реестры**
+- ЕГРЮЛ-карточка: https://www.list-org.com/company/6075508
+- WHOIS доменов: https://whois.ru/cloudcore.ru и https://whois.ru/rocketcloud.ru
+
+**История домена (Wayback — неизменяемые снимки)**
+- Список снимков: https://web.archive.org/cdx/search/cdx?url=cloudcore.ru&fl=timestamp,statuscode&collapse=timestamp:6&limit=50
+- 2016 (старый CloudCore © 2013-2016): https://web.archive.org/web/20160306004529/http://cloudcore.ru/
+- 2022 (домен продавался, 302 → reg.ru): https://web.archive.org/web/20221005115925/http://cloudcore.ru/
+
+**Ключевые пункты оферты — на каких страницах документа** (локальные рендеры):
+- п.4.1.14 (запрет Java) — `render/page_04.png`
+- п.5.13, 5.14 (доплаты, «не твёрдые» цены) — `render/page_07.png`
+- п.7.5 (отказ от гарантий) — `render/page_08.png`
+- п.8.3-8.5 (невозврат, обнуление баланса) — `render/page_09.png`
+- **Лимиты IaaS Lite (IOPS=100, нагрузка на ядро 25 %) — `render/page_12.png`**
+- SLA (99,9 %, исключения, компенсации) — `render/page_11.png`–`render/page_13.png`
+
+Полный перечень локальных файлов — в разделе «Приложения» выше.
 
